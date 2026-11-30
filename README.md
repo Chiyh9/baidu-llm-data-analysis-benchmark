@@ -41,22 +41,31 @@ python score.py --summary
 
 For tasks 2, 5, 6, 8, 9, 10 the script prints the manual rubric instead of inventing a score. Score those by hand and save a JSON file in `results/` with `task`, `model`, `score`, `checks`.
 
-## Results so far (2026-11-30, pilot, n=5)
+## Results (2026-11-30, pilot, n=10, all tasks run)
 
-- task1: ERNIE 3/3, GPT 3/3 — tie
-- task2: GPT leads on structural completeness (8 points vs 4) and factual caution; ERNIE gave specific figures without sources
-- task4: ERNIE 4/4, GPT 4/4 — tie
-- task7: both 3/3 on numbers; GPT leads on rigor (explicitly notes causality cannot be inferred from 3 days; ERNIE over-inferred channel/activity)
-- task8: both 3/3 — tie, both gave cause + verification method
+| Task | ERNIE | GPT-4o | Result |
+|---|---|---|---|
+| 1 Structured JSON | 4/4 | 4/4 | Tie |
+| 2 Tesla analysis | 2/4, figures without sources | 4/4, no unverified numbers | GPT leads |
+| 3 Single-table SQL | 4/4 | 4/4 | Tie |
+| 4 Multi-table SQL | 4/4 | 4/4 | Tie |
+| 5 Data cleaning | 3/3 | 3/3, more complete | Tie, GPT slightly more complete |
+| 6 Chart recommendation | 4/4 | 4/4, more nuanced | Tie, GPT slightly more nuanced |
+| 7 Insight, no fabrication | 3/3, over-inference | 3/3, explicit causality caution | Tie, GPT leads on rigor |
+| 8 Anomaly diagnosis | 3/3 | 3/3 | Tie |
+| 9 PostHog vs Amplitude | 4/4 | 3/4, strong LLM-observability point | ERNIE leads on rubric |
+| 10 Agent Skill design | 4/4 | 2/4 on rubric | ERNIE leads on rubric |
 
-Preliminary conclusions (n=5, not a large-scale benchmark):
+Metrics: NL2SQL accuracy (tasks 3, 4) 100% / 100%; chart recommendation (task 6) 100% / 100%; insight factual accuracy (task 7) 100% / 100%; multi-step reasoning (tasks 4, 8, 10) 100% ERNIE, 67% GPT.
+
+Preliminary conclusions (n=10, not a large-scale benchmark):
 1. No gap on structured format and single-step SQL.
-2. GPT wins on structural completeness and factual caution; ERNIE is more concrete but risks hallucination / over-inference.
+2. GPT wins on structural completeness and factual caution; ERNIE wins on product and Agent-domain knowledge (tasks 9, 10).
 3. The gap is in validation and causal judgement, not generation.
 
 ## Limitations
 
-- Pilot only (n=5 run so far, n=10 designed). Do not present as a large-scale benchmark.
+- Pilot only (n=10). Do not present as a large-scale benchmark.
 - ERNIE figures in task2 were not source-verified; do not cite them as facts.
 - Long-form tasks are manually scored; inter-rater agreement not measured.
 
