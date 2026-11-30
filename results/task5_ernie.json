@@ -1,0 +1,1 @@
+{"task": "task5", "model": "ERNIE", "score": "3/3", "checks": {"identifies_-3_999_null": true, "gives_threshold_or_rule": true, "explains_keep_or_drop_reason": true}, "note": "Deletes -3 and 999, marks null separately, retains 5 values, mean 28.0 median 28 correct, suggests 0-120 validation at ingestion."}

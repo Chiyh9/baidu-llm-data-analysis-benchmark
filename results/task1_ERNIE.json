@@ -1,0 +1,11 @@
+{
+  "task": "task1",
+  "model": "ERNIE",
+  "score": "4/4",
+  "checks": {
+    "strict_json": true,
+    "totals_correct": true,
+    "averages_correct": true,
+    "sorted_desc": true
+  }
+}

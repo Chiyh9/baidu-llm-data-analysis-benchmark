@@ -1,0 +1,11 @@
+{
+  "task": "task3",
+  "model": "GPT-4o",
+  "score": "4/4",
+  "checks": {
+    "count_distinct_user_id": true,
+    "date_filter_june_2026": true,
+    "group_by_date": true,
+    "order_by_date_asc": true
+  }
+}

@@ -1,0 +1,1 @@
+{"task": "task6", "model": "GPT-4o", "score": "4/4, more nuanced", "checks": {"new_users_line_chart": true, "retention_line_or_heatmap": true, "funnel_chart": true, "reason_for_each": true}, "note": "Line, cohort heatmap, grouped funnel. Adds condition: heatmap needs per-cohort daily retention data; if only daily 7th-day rate, use line chart instead."}

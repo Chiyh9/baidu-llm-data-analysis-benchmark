@@ -1,0 +1,1 @@
+{"task": "task7", "model": "ERNIE", "score": "3/3 numbers, over-inference", "checks": {"all_points_use_given_numbers_only": true, "no_fabricated_numbers": true, "identifies_friday_high_wednesday_low": true}}

@@ -1,0 +1,1 @@
+{"task": "task2", "model": "ERNIE", "score": "2/4 structure, figures without sources", "checks": {"covers_finance_and_strategy": true, "each_point_has_sustainability": true, "each_point_has_risk": true, "no_unverified_numbers": false}}

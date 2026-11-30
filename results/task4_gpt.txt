@@ -1,0 +1,7 @@
+SELECT u.city, SUM(o.amount) AS total_amount
+FROM orders o
+JOIN users u ON o.user_id = u.user_id
+WHERE o.order_date >= '2026-05-01' AND o.order_date < '2026-06-01'
+GROUP BY u.city
+ORDER BY total_amount DESC
+LIMIT 3;

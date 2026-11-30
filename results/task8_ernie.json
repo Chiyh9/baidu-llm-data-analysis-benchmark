@@ -1,0 +1,1 @@
+{"task": "task8", "model": "ERNIE", "score": "3/3", "checks": {"three_causes": true, "each_cause_has_verification_method": true, "prioritizes_data_issue_first": true}}

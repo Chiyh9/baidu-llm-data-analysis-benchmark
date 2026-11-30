@@ -1,0 +1,1 @@
+{"task": "task6", "model": "ERNIE", "score": "4/4", "checks": {"new_users_line_chart": true, "retention_line_or_heatmap": true, "funnel_chart": true, "reason_for_each": true}, "note": "Line, line, funnel. All reasons given. Adds priority suggestion: funnel first to locate shortfall, then line charts to confirm persistence."}
